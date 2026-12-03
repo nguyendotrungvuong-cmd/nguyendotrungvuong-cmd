@@ -34,6 +34,8 @@ Data Engineering & Analytics → Data Platform Engineering → Distributed Data 
 
 Currently exploring data reliability, database internals, scalability and distributed systems through technical reading and hands-on labs.
 
-## 05 / GitHub activity
+## 05 / GitHub Activity
 
-[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=nguyendotrungvuong-cmd&show_icons=true&hide_border=true&theme=github_dark)](https://github.com/nguyendotrungvuong-cmd)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nguyendotrungvuong-cmd&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+</p>
