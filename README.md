@@ -37,5 +37,5 @@ Currently exploring data reliability, database internals, scalability and distri
 ## 05 / GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nguyendotrungvuong-cmd&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=nguyendotrungvuong-cmd&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
