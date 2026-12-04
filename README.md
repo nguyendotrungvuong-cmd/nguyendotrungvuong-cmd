@@ -1,6 +1,10 @@
 ![DataForge — Nguyen Do Trung Vuong](assets/banner.svg)
 
-Third-year Data Science student at HUIT, building reliable data pipelines and turning data into actionable insights. Open to Data Engineering and Data Analytics internships.
+Third-year Data Science student at HUIT with hands-on experience in SQL, Python, Power BI, and BigQuery.
+
+I build end-to-end analytics solutions, from collecting and transforming raw data to delivering reliable dashboards and actionable business insights.
+
+Currently seeking a Data Analyst / Business Intelligence Internship, with a strong foundation in Data Engineering.
 
 [GitHub](https://github.com/nguyendotrungvuong-cmd) · [Email](mailto:nguyendotrungvuong@gmail.com)
 
