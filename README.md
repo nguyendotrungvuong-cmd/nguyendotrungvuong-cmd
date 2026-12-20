@@ -16,41 +16,82 @@ Interested in Data Engineering and Analytics Engineering internships, while buil
 
 [GitHub](https://github.com/nguyendotrungvuong-cmd) · [Email](mailto:nguyendotrungvuong@gmail.com)
 
-## 01 / Featured work
+## 🌿 What I'm building
 
-| Project | Analysis & results |
-| :--- | :--- |
-| [**StreamPulse**](https://github.com/nguyendotrungvuong-cmd/Project1_StreamPulse) | YouTube growth intelligence: 265 videos, 72.5M cumulative video views, 10.23M net channel views gained over 7 days. Seven integer KPIs reconciled against BigQuery. |
-| [**Hospital Observatory**](https://github.com/nguyendotrungvuong-cmd/Hospital-Observatory-Patient-Experience-Analytics) | Patient experience analytics across 9 regions and 51 state-level units. Identified Care Transition as an improvement priority (51.04% Top Box). |
-| [**PharmaScope**](https://github.com/nguyendotrungvuong-cmd/Mini-End-to-End-Data-Engineering-Business-Intelligence-Project) | Pricing and assortment analysis of 1,229 unique SKUs. Of 832 SKUs priced above zero, 84.38% cost at most VND 500,000; 397 zero-price records require review. |
-| [**WayToData Ω∞**](https://github.com/nguyendotrungvuong-cmd/waytodata_lab) | Long-term engineering and research lab for dependency-aware architecture intelligence, with learning modules, experiments and a planned platform roadmap. Not yet a production application. |
+<table>
+<tr><td width="50%" valign="top">
 
-## 02 / Data engineering lifecycle
+### [StreamPulse ↗](https://github.com/nguyendotrungvuong-cmd/Project1_StreamPulse)
+`DATA ENGINEERING · ANALYTICS`
 
-![Data engineering lifecycle: generation, ingestion, transformation, serving, storage and six undercurrents](assets/lifecycle.svg)
+YouTube growth intelligence, from ingestion to reconciled KPIs.
 
-*Adapted from Fundamentals of Data Engineering by Joe Reis and Matt Housley. A learning framework, not a claim that every stage has been mastered.*
+**265 videos · 72.5M cumulative video views**
 
-## 03 / Technical stack
+10.23M net channel views gained over 7 days; seven integer KPIs reconciled against BigQuery.
 
-| Area | Tools & practices |
-| :--- | :--- |
-| Programming & processing | Python · SQL · Bash · Pandas · REST API · Playwright |
-| Data engineering | BigQuery · PostgreSQL · ETL/ELT · Fact/Dimension · SQL MERGE · Partitioning · Clustering |
-| Analytics & BI | Power BI · DAX · KPI analysis · Data reconciliation |
-| Infrastructure | GCP Compute Engine · Linux · Cron · Git/GitHub |
-| Lab experience | Airflow · Docker Compose · GitHub Actions |
+</td><td width="50%" valign="top">
 
-## 04 / Growing as an engineer
+### [WayToData Ω∞ ↗](https://github.com/nguyendotrungvuong-cmd/waytodata_lab)
+`SYSTEMS · RESEARCH`
 
-Data Engineering & Analytics → Data Platform Engineering → Distributed Systems & Data Architecture
+Exploring dependency-aware architecture intelligence through learning modules and reproducible experiments.
 
-Currently studying data reliability, database internals, scalability and distributed systems through technical reading and hands-on labs. WayToData connects those foundations to architecture analysis, reproducible experiments and future research.
+**Long-term research &amp; engineering lab**
 
-## 05 / A little progress every day
+A planned platform, not yet a production application.
+
+</td></tr>
+<tr><td valign="top">
+
+### [Hospital Observatory ↗](https://github.com/nguyendotrungvuong-cmd/Hospital-Observatory-Patient-Experience-Analytics)
+`HEALTHCARE · ANALYTICS`
+
+Patient experience across **9 regions and 51 state-level units**. Care Transition identified as an improvement priority (51.04% Top Box).
+
+</td><td valign="top">
+
+### [PharmaScope ↗](https://github.com/nguyendotrungvuong-cmd/Mini-End-to-End-Data-Engineering-Business-Intelligence-Project)
+`RETAIL · DATA &amp; BI`
+
+Pricing and assortment across **1,229 unique SKUs**. Of 832 positive-price SKUs, 84.38% cost at most VND 500,000; 397 zero-price records require review.
+
+</td></tr>
+</table>
+
+## How I think about data
+
+From a raw event to a trustworthy decision — every stage matters.
+
+![Animated data engineering lifecycle](assets/lifecycle.svg)
+
+*Adapted from Fundamentals of Data Engineering by Joe Reis and Matt Housley. A learning framework, not a claim of mastery.*
+
+## My engineering toolkit
+
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=86efac)
+![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=86efac)
+![BigQuery](https://img.shields.io/badge/BigQuery-161b22?style=flat-square&logo=googlebigquery&logoColor=86efac)
+![Power BI](https://img.shields.io/badge/Power%20BI-161b22?style=flat-square&logo=powerbi&logoColor=86efac)
+![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=86efac)
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=86efac)
+
+**Build & process** — Python, SQL, Bash, Pandas, REST APIs, Playwright.
+
+**Model & serve** — BigQuery, PostgreSQL, ETL/ELT, fact/dimension, SQL MERGE, partitioning, clustering, Power BI, DAX, KPI analysis and reconciliation.
+
+**Run & learn** — GCP Compute Engine, Linux, Cron, Git/GitHub; lab experience with Airflow, Docker Compose and GitHub Actions.
+
+## Where I'm heading
+
+![Learning direction: analytics and data engineering, data platforms, distributed architecture](assets/journey.svg)
+
+Currently studying data reliability, database internals, scalability and distributed systems through technical reading and hands-on labs. WayToData connects those foundations to architecture analysis and research.
+
+## A little progress every day ☀️
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=nguyendotrungvuong-cmd&theme=github-dark&ring=2ea96b&fire=36cc8a&currStreakLabel=69c995&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=nguyendotrungvuong-cmd&amp;theme=github-dark&amp;background=0D1117&amp;ring=3FB950&amp;fire=F2D675&amp;currStreakLabel=86EFAC&amp;hide_border=true" alt="GitHub Streak" />
 </p>
 
 <div align="center">
