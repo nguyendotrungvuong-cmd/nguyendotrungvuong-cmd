@@ -6,7 +6,9 @@
 
 </div>
 
-Third-year Data Science student at HUIT with hands-on experience in SQL, Python, Power BI, and BigQuery.
+### Hey, glad you're here! 🌱
+
+I'm Vuong, a third-year Data Science student at HUIT with hands-on experience in SQL, Python, Power BI, and BigQuery. I enjoy figuring out how things work, turning ideas into systems, and learning something new along the way.
 
 I build end-to-end analytics solutions, from collecting and transforming raw data to delivering reliable dashboards and actionable business insights.
 
@@ -39,14 +41,20 @@ Interested in Data Engineering and Analytics Engineering internships, while buil
 | Infrastructure | GCP Compute Engine · Linux · Cron · Git/GitHub |
 | Lab experience | Airflow · Docker Compose · GitHub Actions |
 
-## 04 / Engineering direction
+## 04 / Growing as an engineer
 
 Data Engineering & Analytics → Data Platform Engineering → Distributed Systems & Data Architecture
 
 Currently studying data reliability, database internals, scalability and distributed systems through technical reading and hands-on labs. WayToData connects those foundations to architecture analysis, reproducible experiments and future research.
 
-## 05 / GitHub Activity
+## 05 / A little progress every day
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=nguyendotrungvuong-cmd&theme=github-dark&ring=2ea96b&fire=36cc8a&currStreakLabel=69c995&hide_border=true" alt="GitHub Streak" />
 </p>
+
+<div align="center">
+
+*Stay curious. Keep building. Enjoy the journey.* 🌿
+
+</div>
